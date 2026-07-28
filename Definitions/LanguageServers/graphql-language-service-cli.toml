@@ -1,0 +1,19 @@
+id = "graphql-language-service-cli"
+name = "GraphQL Language Service"
+languages = [ "graphql" ]
+package = "graphql-language-service-cli"
+command = [ "graphql-lsp", "server", "--method", "stream" ]
+root_markers = [
+  "graphql.config.js",
+  "graphql.config.cjs",
+  "graphql.config.mjs",
+  "graphql.config.ts",
+  "graphql.config.json",
+  "graphql.config.yml",
+  "graphql.config.yaml",
+  ".graphqlrc",
+  ".graphqlrc.js",
+  ".graphqlrc.json",
+  ".graphqlrc.yml",
+  ".graphqlrc.yaml",
+]

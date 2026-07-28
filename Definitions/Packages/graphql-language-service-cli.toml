@@ -1,0 +1,12 @@
+id = "graphql-language-service-cli"
+name = "GraphQL Language Service"
+description = "A language server for GraphQL schemas and operations, maintained by the GraphQL Foundation."
+homepage = "https://github.com/graphql/graphiql/tree/main/packages/graphql-language-service-cli"
+licenses = ["MIT"]
+categories = ["LSP"]
+
+[source]
+id = "pkg:npm/graphql-language-service-cli@3.5.0"
+
+[bin]
+graphql-lsp = "npm:graphql-lsp"

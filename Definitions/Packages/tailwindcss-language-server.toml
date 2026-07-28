@@ -1,0 +1,12 @@
+id = "tailwindcss-language-server"
+name = "Tailwind CSS Language Server"
+description = "Language Server Protocol implementation for Tailwind CSS."
+homepage = "https://github.com/tailwindlabs/tailwindcss-intellisense"
+licenses = ["MIT"]
+categories = ["LSP"]
+
+[source]
+id = "pkg:npm/%40tailwindcss/language-server@0.16.0"
+
+[bin]
+tailwindcss-language-server = "npm:tailwindcss-language-server"

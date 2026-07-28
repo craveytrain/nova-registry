@@ -1,0 +1,30 @@
+id = "tailwindcss-language-server"
+name = "Tailwind CSS Language Server"
+languages = [
+  "html",
+  "css",
+  "scss",
+  "less",
+  "javascript",
+  "typescript",
+  "tsx",
+  "astro",
+  "svelte",
+  "vue",
+]
+package = "tailwindcss-language-server"
+command = [ "tailwindcss-language-server", "--stdio" ]
+root_markers = [
+  "tailwind.config.js",
+  "tailwind.config.cjs",
+  "tailwind.config.mjs",
+  "tailwind.config.ts",
+  "postcss.config.js",
+  "postcss.config.cjs",
+  "postcss.config.mjs",
+  "postcss.config.ts",
+  "package.json",
+]
+extensions_replaceable = [
+  "jasonplatts.tailwindcss",
+]
